@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WA Chauffeur | Premium Chauffeur Service in Western Australia</title>
+    <meta name="description" content="WA Chauffeur provides luxury Mercedes chauffeur services across Western Australia. Airport transfers, weddings, corporate transport, wine tours and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#home" class="logo" id="logo">
+                <span class="logo__wa">WA</span><span class="logo__chauffeur">Chauffeur</span>
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav__link active" id="nav-home">Home</a>
+                <a href="#fleet" class="nav__link" id="nav-fleet">Our Fleet</a>
+                <a href="#services" class="nav__link" id="nav-services">Services</a>
+                <a href="#contact" class="nav__link nav__link--cta" id="nav-book">Book Now</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero__overlay"></div>
+        <div class="hero__particles" id="particles"></div>
+        <div class="container hero__content">
+            <p class="hero__tagline animate-on-scroll">Premium Chauffeur Experience</p>
+            <h1 class="hero__title animate-on-scroll">
+                Your Luxury Ride<br>Across <span class="hero__highlight">Western Australia</span>
+            </h1>
+            <p class="hero__subtitle animate-on-scroll">
+                Experience world-class chauffeur service with our Mercedes fleet. Available all around WA for airport transfers, weddings, corporate events & more.
+            </p>
+            <div class="hero__contact animate-on-scroll">
+                <a href="tel:+610449994390" class="btn btn--primary" id="hero-call-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    0449 994 390
+                </a>
+                <a href="mailto:wachauffeur@gmail.com" class="btn btn--outline" id="hero-email-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    wachauffeur@gmail.com
+                </a>
+            </div>
+            <div class="hero__scroll animate-on-scroll">
+                <a href="#fleet" class="hero__scroll-link">
+                    <span>Explore Our Fleet</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FLEET SECTION ===== -->
+    <section class="fleet" id="fleet">
+        <div class="container">
+            <p class="section__tagline animate-on-scroll">Our Collection</p>
+            <h2 class="section__title animate-on-scroll">The Fleet</h2>
+            <p class="section__description animate-on-scroll">
+                Travel in style with our meticulously maintained Mercedes fleet. Every journey is a first-class experience.
+            </p>
+            <div class="fleet__grid">
+                <!-- S-Class -->
+                <div class="fleet__card animate-on-scroll" id="fleet-sclass">
+                    <div class="fleet__card-image">
+                        <img src="images/sclass.png" alt="Mercedes S-Class luxury sedan" loading="lazy">
+                        <div class="fleet__card-badge">Sedan</div>
+                    </div>
+                    <div class="fleet__card-content">
+                        <h3 class="fleet__card-title">S-Class Mercedes</h3>
+                        <div class="fleet__card-specs">
+                            <div class="fleet__spec">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                <span>4 Seater</span>
+                            </div>
+                            <div class="fleet__spec">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><polyline points="16 7 16 2 8 2 8 7"/>
+                                </svg>
+                                <span>2 Large Bags</span>
+                            </div>
+                            <div class="fleet__spec">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="4" y="8" width="16" height="12" rx="2" ry="2"/><polyline points="14 8 14 4 10 4 10 8"/>
+                                </svg>
+                                <span>2 Small Bags</span>
+                            </div>
+                        </div>
+                        <a href="#contact" class="btn btn--primary btn--sm" id="book-sclass">Book S-Class</a>
+                    </div>
+                </div>
+                <!-- V-Class -->
+                <div class="fleet__card animate-on-scroll" id="fleet-vclass">
+                    <div class="fleet__card-image">
+                        <img src="images/vclass.png" alt="Mercedes V-Class luxury van" loading="lazy">
+                        <div class="fleet__card-badge">Van</div>
+                    </div>
+                    <div class="fleet__card-content">
+                        <h3 class="fleet__card-title">V-Class Mercedes Van</h3>
+                        <div class="fleet__card-specs">
+                            <div class="fleet__spec">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                <span>7 Seater</span>
+                            </div>
+                            <div class="fleet__spec">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><polyline points="16 7 16 2 8 2 8 7"/>
+                                </svg>
+                                <span>4 Large Bags</span>
+                            </div>
+                            <div class="fleet__spec">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="4" y="8" width="16" height="12" rx="2" ry="2"/><polyline points="14 8 14 4 10 4 10 8"/>
+                                </svg>
+                                <span>4 Small Bags</span>
+                            </div>
+                        </div>
+                        <a href="#contact" class="btn btn--primary btn--sm" id="book-vclass">Book V-Class</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <p class="section__tagline animate-on-scroll">What We Offer</p>
+            <h2 class="section__title animate-on-scroll">Our Services</h2>
+            <p class="section__description animate-on-scroll">
+                We provide a comprehensive range of professional chauffeur services, including airport transfers, corporate events, and bespoke wine tours — all tailored to your needs.
+            </p>
+            <div class="services__grid">
+                <div class="service__card animate-on-scroll" id="service-airport">
+                    <div class="service__card-image">
+                        <img src="images/airport.png" alt="Airport transfer service" loading="lazy">
+                    </div>
+                    <div class="service__card-overlay">
+                        <h3 class="service__card-title">Airport Transfers</h3>
+                        <p class="service__card-text">Reliable, on-time pickup and drop-off to Perth Airport and all regional airports across WA.</p>
+                    </div>
+                </div>
+                <div class="service__card animate-on-scroll" id="service-wedding">
+                    <div class="service__card-image">
+                        <img src="images/wedding.png" alt="Wedding chauffeur service" loading="lazy">
+                    </div>
+                    <div class="service__card-overlay">
+                        <h3 class="service__card-title">Wedding &amp; Special Events</h3>
+                        <p class="service__card-text">Make your special day unforgettable with our elegant chauffeur-driven Mercedes fleet.</p>
+                    </div>
+                </div>
+                <div class="service__card animate-on-scroll" id="service-corporate">
+                    <div class="service__card-image">
+                        <img src="images/corporate.png" alt="Corporate transport service" loading="lazy">
+                    </div>
+                    <div class="service__card-overlay">
+                        <h3 class="service__card-title">Corporate Transport</h3>
+                        <p class="service__card-text">Professional, punctual executive transport for business meetings, conferences and corporate events.</p>
+                    </div>
+                </div>
+                <div class="service__card animate-on-scroll" id="service-concerts">
+                    <div class="service__card-image">
+                        <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=600&h=400&fit=crop" alt="Concerts and sporting events" loading="lazy">
+                    </div>
+                    <div class="service__card-overlay">
+                        <h3 class="service__card-title">Concerts &amp; Sporting Events</h3>
+                        <p class="service__card-text">Arrive in style and skip the parking hassle at Optus Stadium, RAC Arena and all major venues.</p>
+                    </div>
+                </div>
+                <div class="service__card animate-on-scroll" id="service-wine">
+                    <div class="service__card-image">
+                        <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=600&h=400&fit=crop" alt="Wine tour and sightseeing" loading="lazy">
+                    </div>
+                    <div class="service__card-overlay">
+                        <h3 class="service__card-title">Wine Tours &amp; Sightseeing</h3>
+                        <p class="service__card-text">Explore Swan Valley, Margaret River and more with a personal chauffeur — sip, savour and relax.</p>
+                    </div>
+                </div>
+                <div class="service__card animate-on-scroll" id="service-nightout">
+                    <div class="service__card-image">
+                        <img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=600&h=400&fit=crop" alt="Night out chauffeur service" loading="lazy">
+                    </div>
+                    <div class="service__card-overlay">
+                        <h3 class="service__card-title">Night Out</h3>
+                        <p class="service__card-text">Romantic dinners, anniversary surprises or a night on the town — we'll get you there and back safely.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT / BOOKING SECTION ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact__grid">
+                <div class="contact__info animate-on-scroll">
+                    <p class="section__tagline">Get In Touch</p>
+                    <h2 class="section__title section__title--left">Let's Chat<br>to Learn More</h2>
+                    <p class="contact__description">
+                        Ready to experience luxury travel? Fill out the form or contact us directly. We're available 24/7 for all your chauffeur needs across Western Australia.
+                    </p>
+                    <div class="contact__details">
+                        <a href="tel:+610449994390" class="contact__detail" id="contact-phone">
+                            <div class="contact__detail-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="contact__detail-label">Call Us</p>
+                                <p class="contact__detail-value">0449 994 390</p>
+                            </div>
+                        </a>
+                        <a href="mailto:wachauffeur@gmail.com" class="contact__detail" id="contact-email">
+                            <div class="contact__detail-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="contact__detail-label">Email Us</p>
+                                <p class="contact__detail-value">wachauffeur@gmail.com</p>
+                            </div>
+                        </a>
+                        <div class="contact__detail" id="contact-location">
+                            <div class="contact__detail-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="contact__detail-label">Serving</p>
+                                <p class="contact__detail-value">All areas across WA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact__form animate-on-scroll" id="booking-form">
+                    <h3 class="contact__form-title">Book Your Ride</h3>
+                    <div class="form__group">
+                        <input type="text" id="name" name="name" placeholder=" " required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form__group">
+                            <input type="tel" id="mobile" name="mobile" placeholder=" " required>
+                            <label for="mobile">Mobile Number</label>
+                        </div>
+                    </div>
+                    <div class="form__row">
+                        <div class="form__group">
+                            <input type="date" id="booking-date" name="booking-date" required>
+                            <label for="booking-date" class="label--always">Booking Date</label>
+                        </div>
+                        <div class="form__group">
+                            <input type="time" id="booking-time" name="booking-time" required>
+                            <label for="booking-time" class="label--always">Booking Time</label>
+                        </div>
+                    </div>
+                    <div class="form__group">
+                        <textarea id="message" name="message" rows="4" placeholder=" "></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+                        <span>Send Booking Request</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#home" class="logo">
+                    <span class="logo__wa">WA</span><span class="logo__chauffeur">Chauffeur</span>
+                </a>
+                <p class="footer__tagline">Premium chauffeur service across Western Australia</p>
+            </div>
+            <div class="footer__links">
+                <a href="#home">Home</a>
+                <a href="#fleet">Our Fleet</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Book Now</a>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 WA Chauffeur Service. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
